@@ -115,7 +115,8 @@ export const BRAND: BrandConfig = {
     {
       name: "Jimmy Beaulieu",
       title: "Courtier immobilier résidentiel · RE/MAX",
-      photo: "/broker-1.svg",
+      // Vraie photo — fiche courtier publique remax-quebec.com.
+      photo: "/jimmy-beaulieu.jpg",
       objectPosition: "50% 18%",
       phoneDisplay: "514 688-6675",
       phoneTel: "+15146886675",
