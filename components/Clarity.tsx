@@ -2,8 +2,8 @@
 
 import Script from "next/script";
 
-// Microsoft Clarity — À REMPLIR AU DÉPLOIEMENT. Vide = aucun script Clarity injecté.
-const CLARITY_PROJECT_ID = "";
+// Microsoft Clarity — projet dédié de Jimmy (vente ou achat). Vide = aucun script injecté.
+const CLARITY_PROJECT_ID: string = "zva7gof78x";
 
 export default function Clarity() {
   if (!CLARITY_PROJECT_ID) return null;
